@@ -1,0 +1,49 @@
+﻿text,sentiment,complaint_type
+The doctor was excellent and explained everything clearly,Positive,No Complaint
+"I waited more than three hours to see the doctor, it was unacceptable",Negative,Waiting Time
+The nurse was rude and ignored my questions,Negative,Staff Behavior
+The waiting room was dirty and the bathroom smelled terrible,Negative,Cleanliness
+I was overcharged on my bill and nobody could explain the fees,Negative,Billing
+"The staff were friendly and very helpful, thank you",Positive,No Complaint
+My diagnosis was wrong and the treatment made things worse,Negative,Medical Care
+There is no parking space and the elevator is broken,Negative,Facilities
+"I could not book an appointment online, the system keeps failing",Negative,Appointments
+"Great service, fast and professional",Positive,No Complaint
+"The hospital is okay, nothing special",Neutral,Other
+I came for a routine check up today,Neutral,Other
+The clinic was spotless and the care was wonderful,Positive,No Complaint
+The receptionist shouted at me and was very unprofessional,Negative,Staff Behavior
+Prices are too expensive for a simple consultation,Negative,Billing
+Very long queue and slow service at the pharmacy,Negative,Waiting Time
+My appointment was cancelled without any notification,Negative,Appointments
+The room was noisy and the air conditioning did not work,Negative,Facilities
+The surgeon was careful and the surgery went smoothly,Positive,No Complaint
+"I am disappointed, the medication prescribed was not right for my symptoms",Negative,Medical Care
+The bathrooms are filthy and nobody cleans them,Negative,Cleanliness
+"Not satisfied with the delay, I waited an hour past my scheduled time",Negative,Waiting Time
+"Excellent hospital, clean rooms and kind nurses",Positive,No Complaint
+"Terrible experience, the staff were arrogant and careless",Negative,Staff Behavior
+It took forever to get my lab results and the delay was frustrating,Negative,Waiting Time
+"The pharmacy gave me the wrong medicine, this is dangerous",Negative,Medical Care
+"They charged me twice for the same visit, this is outrageous",Negative,Billing
+The chairs in the waiting area are broken and the place is crowded,Negative,Facilities
+Thank you to the nurses for their care,Positive,No Complaint
+The online booking system is easy and the reminder was helpful,Positive,No Complaint
+الدكتور ممتاز وشرح لي حالتي بشكل واضح,Positive,No Complaint
+انتظرت ساعات طويلة والخدمة بطيئة جدا,Negative,Waiting Time
+الممرضة كانت وقحة ولم تحترمني,Negative,Staff Behavior
+دورات المياه متسخة والرائحة سيئة جدا,Negative,Cleanliness
+الفاتورة غالية جدا ولم يشرح لي أحد الرسوم,Negative,Billing
+الموظفين متعاونين ولطيفين وأشكرهم,Positive,No Complaint
+التشخيص كان خاطئ والعلاج لم يفدني,Negative,Medical Care
+لا يوجد موقف سيارات والمصعد معطل,Negative,Facilities
+لم أستطع حجز موعد عبر التطبيق والنظام سيء,Negative,Appointments
+خدمة رائعة وسريعة وأنصح الجميع بها,Positive,No Complaint
+كانت زيارتي عادية اليوم,Neutral,Other
+زرت المستشفى اليوم مع والدي,Neutral,Other
+العيادة نظيفة جدا والرعاية ممتازة,Positive,No Complaint
+الإهمال واضح والموظفين لا يهتمون بالمرضى,Negative,Staff Behavior
+الأسعار غالية جدا مقارنة بالخدمة,Negative,Billing
+ازدحام شديد وضوضاء مزعجة في الاستقبال,Negative,Facilities
+تم إلغاء موعدي دون أي إشعار,Negative,Appointments
+شكرا لكم على الاهتمام والرعاية الطبية الممتازة,Positive,No Complaint
